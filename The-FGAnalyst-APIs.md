@@ -218,3 +218,78 @@ This API endpoint returns the Fall Guys in-game newsfeed and scheduled newsfeed 
 }
 ```
 ## [Try it out for yourself!](https://cloudseeker.xyz/api/cv2/newsfeed/)
+# `creative`
+Get detailed information (including stuff not displayed in-game like dislikes) about a Creative level using a sharecode using this endpoint.
+## REQUIRED GET argument: `share_code`
+The share code for the level.
+## Optional GET argument: `version`
+The version number for a level. Yes, you can get past versions of Creative levels!
+## Example
+```json
+{
+  "xstatus": "success",
+  "level_data": [
+    {
+      "share_code": "0000-0000-0000",
+      "author": {
+        "name_per_platform": {
+          "eos": "User-07c41d4c0c"
+        },
+        "nickname_content_id": "Rookie",
+        "nameplate_content_id": "nameplate_generic_003"
+      },
+      "version_metadata": {
+        "version": 31,
+        "status": "PublishedAndUnmoderated",
+        "title": "Red Cheeseboard 1",
+        "description": "",
+        "creator_tags": [],
+        "max_player_count": 12,
+        "scene_url": "https://fallguys-prod-player-level.azureedge.net/assets/T1M5j7zjJJKfEYKzlXd5goO6Fi-JBkoOs1bCdoVXrzcu4JEYEH6dWec8lk8aE1BL.json",
+        "thumb_url": null,
+        "platform_id": "win",
+        "last_modified_date": "2023-10-20T16:56:52.186Z",
+        "game_mode_id": "GAMEMODE_GAUNTLET",
+        "level_theme_id": "THEME_VANILLA",
+        "client_version": "10.4.2",
+        "config": {
+          "qualification_percentage": 60,
+          "time_limit_seconds": 240
+        },
+        "is_completed": true,
+        "qualification_percent": 60
+      },
+      "stats": {
+        "play_count": 10813,
+        "likes": 1032,
+        "dislikes": 439,
+        "difficulty_tag": "Easy"
+      },
+      "images": {},
+      "difficulty_tag": "Easy",
+      "play_count": 10813
+    }
+  ],
+  "contentVersion": "6b103e390a9ead2ae3e9160dc96913baa8f7ce36",
+  "environment": {
+    "environment_id": "production",
+    "game_version": "11.1.0",
+    "client_signature": "BEF54FB2F5E5B5C3E2CDA245B54E31585EBB6500BBA130EDC98331659CB64E8E"
+  },
+  "debug": {
+    "thing": false
+  },
+  "notice": "The Polish Fall Guys Twitter account tends to get freaky at night..."
+}
+```
+## [Try it out for yourself using sharecode 0000-0000-0000!](https://cloudseeker.xyz/api/cv2/creative/?share_code=0000-0000-0000)
+# `creative-discovery`
+This API endpoint returns a list of the Creative levels available in the Discovery tab, and quick information about them.
+## [Try it out for yourself!](https://cloudseeker.xyz/api/cv2/creative-discovery/)
+# `creative-explore`
+This API endpoint returns a list of the Creative levels available in the Explore show.
+## WARNING!
+Responses from this API endpoint take a considerably longer amount of time to arrive (usually around 10 seconds!) because it has to process and display approximately 1100 Creative levels in a JSON object. This also means that you need to expect considerably LARGE responses from this API!
+## [With that being considered, try it out for yourself!](https://cloudseeker.xyz/api/cv2/creative-explore/)
+# `creative-random`
+This API endpoint returns a random Fall Guys Creative sharecode from the FGAnalyst Creative index.
