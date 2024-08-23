@@ -293,3 +293,13 @@ Responses from this API endpoint take a considerably longer amount of time to ar
 ## [With that being considered, try it out for yourself!](https://cloudseeker.xyz/api/cv2/creative-explore/)
 # `creative-random`
 This API endpoint returns a random Fall Guys Creative sharecode from the FGAnalyst Creative index.
+## Example
+```json
+{
+  "xstatus": "success",
+  "share_code": "0134-1156-4009",
+  "debug": [],
+  "notice": "Reminder that you can switch to dark mode in the settings menu..."
+}
+```json
+## [Try it out for yourself!](https://cloudseeker.xyz/api/cv2/creative-random/)
