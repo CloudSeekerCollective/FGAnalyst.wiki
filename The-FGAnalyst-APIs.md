@@ -301,5 +301,5 @@ This API endpoint returns a random Fall Guys Creative sharecode from the FGAnaly
   "debug": [],
   "notice": "Reminder that you can switch to dark mode in the settings menu..."
 }
-```json
+```
 ## [Try it out for yourself!](https://cloudseeker.xyz/api/cv2/creative-random/)
