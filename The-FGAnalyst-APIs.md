@@ -32,6 +32,7 @@ FGAnalyst supports getting content in various locales provided by Fall Guys. Suc
 - Polish `pl`
 ### The `mobile` GET argument
 If the `mobile` GET argument is set in any request, the APIs will return content from the special mobile content file.
+**NOTE: This is temporarily disabled on the main FGAnalyst instance due to a server storage issue.**
 ### Response example
 Here's an example of a response from the `/api/cv2/download-direct/` API:
 ```json
@@ -287,9 +288,11 @@ The version number for a level. Yes, you can get past versions of Creative level
 This API endpoint returns a list of the Creative levels available in the Discovery tab, and quick information about them.
 ## [Try it out for yourself!](https://cloudseeker.xyz/api/cv2/creative-discovery/)
 # `creative-explore`
-This API endpoint returns a list of the Creative levels available in the Explore show.
+This API endpoint returns a list of the Creative levels available in the Explore shows.
 ## WARNING!
 Responses from this API endpoint take a considerably longer amount of time to arrive (usually around 10 seconds!) because it has to process and display approximately 1100 Creative levels in a JSON object. This also means that you need to expect considerably LARGE responses from this API!
+## OPTIONAL GET Argument: `all_collections`
+Unused Explore collections are no longer displayed by default, so if you want to see the unused collections too, then you can set this GET argument to `1`!
 ## [With that being considered, try it out for yourself!](https://cloudseeker.xyz/api/cv2/creative-explore/)
 # `creative-random`
 This API endpoint returns a random Fall Guys Creative sharecode from the FGAnalyst Creative index.
